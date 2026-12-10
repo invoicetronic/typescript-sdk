@@ -6,7 +6,7 @@ Account status with remaining operations and signatures.
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**operation_left** | **number** | Operations (invoices and validations) left. | [optional] [default to undefined]
+**operation_left** | **number** | Operations left (sent and received invoices, validations, notification file downloads). | [optional] [default to undefined]
 **signature_left** | **number** | Signatures left. | [optional] [default to undefined]
 **has_active_seat** | **boolean** | Whether the current API key has an active Desk seat. | [optional] [default to undefined]
 **is_sub_key** | **boolean** | Whether the current API key is a sub-key (restricted key). | [optional] [default to undefined]
